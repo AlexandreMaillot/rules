@@ -9,6 +9,7 @@ alwaysApply: true
 
 - Les maquettes du projet (exports de l'outil de design, handoff, fichiers de design versionnés) font foi.
 - Un écart n'est admis que s'il est **demandé par l'utilisateur**. Un écart imposé par une contrainte (accessibilité, contraste, sécurité, plateforme) est **signalé** à l'utilisateur, jamais décidé en silence.
+- Quand une maquette **contredit un critère du ticket** (contact, débordement, texte coupé), l'agent s'arrête sur le cas mesuré et **demande** : il ne choisit pas lui-même la valeur de l'écart, même en appliquant un principe déjà tranché pour un cas voisin.
 - **Chaque demande de l'utilisateur qui diffère d'une maquette, ou qui ajoute un écran, un état, un texte ou une animation sans maquette, est consignée** dans un journal, pour qu'il puisse l'exporter vers l'outil de design et mettre les maquettes à jour.
 
 ## Où

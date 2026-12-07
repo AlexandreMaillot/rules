@@ -35,6 +35,8 @@ flutter test
 ## Anti-pattern
 
 - ❌ Lancer `flutter test` directement après un `git checkout` ou `git worktree add` neuf → conclure à tort à une régression.
+- ❌ Lancer `melos run analyze` dans un worktree neuf sans `flutter gen-l10n` : l'analyse échoue elle aussi sur les localisations absentes.
+- ❌ Compter sur `melos run gen` pour les localisations : il lance `build_runner` (chemins d'assets), pas `gen-l10n`.
 - ❌ Pousser un commit de panique qui ajoute le fichier généré au repo → casser le `.gitignore` et créer une dette de drift CI vs local.
 
 ## Note CI
