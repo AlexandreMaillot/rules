@@ -17,7 +17,7 @@ alwaysApply: true
 - **Toujours committer (ou `git stash`) les modifications du working tree AVANT de lancer un agent qui fait des `git checkout` / `git rebase`** — sinon elles peuvent être perdues (vécu : des fixes UI ont disparu pendant des changements de branche d'agents, à reconstruire).
 - Après un agent qui a touché git : `git status` pour vérifier l'état du working tree avant tout commit.
 - Quand un agent committe : `git add <fichiers précis>`, **jamais `git add -A`** (sinon des fichiers non liés — `.specstory/`, `.idea/runConfigurations/*`, fichiers générés d'autres apps — partent dans le commit).
-- Le `cd` du shell persiste entre les commandes : après un `cd /tmp/<autre-repo>` (ex. clone d'un repo de référence), **revenir explicitement au repo principal** avant les commandes `git`/`gh`, sinon elles ciblent le mauvais dépôt.
+- Le `cd` du shell persiste entre les commandes : après un `cd ../worktrees/<autre-repo>` (ex. clone d'un repo de référence), **revenir explicitement au repo principal** avant les commandes `git`/`gh`, sinon elles ciblent le mauvais dépôt.
 
 ## Déploiement après merge
 
