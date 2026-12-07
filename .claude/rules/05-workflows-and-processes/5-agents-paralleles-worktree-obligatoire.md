@@ -21,10 +21,17 @@ Détecté via `git reflog` après coup — mais entre-temps des heures de travai
 
 **Tout agent qui modifie le working tree** (édition de fichier, commit, rebase, cherry-pick, stash, checkout) en parallèle d'un autre agent **DOIT** :
 
-1. **Première action** : `git worktree add /tmp/<agent-name>-<sujet> <branche-ou-master>` (puis `cd /tmp/<agent-name>-<sujet>`)
+1. **Première action** : `git worktree add ../worktrees/<depot>-<sujet> <branche-ou-master>` (puis `cd ../worktrees/<depot>-<sujet>`)
 2. **INTERDIT** : tout `git checkout`, `git stash`, `git rebase`, `git reset`, `git cherry-pick` dans le main repo tant qu'un autre agent y travaille
-3. **Sous-worktrees parallélisables** : si l'agent lance lui-même 2-3 PRs en parallèle, créer 2-3 sous-worktrees (`/tmp/<agent>-pr1`, `/tmp/<agent>-pr2`, ...)
-4. **Nettoyage** : `git worktree remove --force /tmp/<agent>-<sujet>` après merge complet (sinon les branches restent verrouillées par le worktree)
+3. **Sous-worktrees parallélisables** : si l'agent lance lui-même 2-3 PRs en parallèle, créer 2-3 sous-worktrees (`../worktrees/<depot>-<sujet>-pr1`, `../worktrees/<depot>-<sujet>-pr2`, ...)
+4. **Nettoyage** : `git worktree remove --force ../worktrees/<depot>-<sujet>` après merge complet (sinon les branches restent verrouillées par le worktree)
+
+## Où créer les worktrees
+
+Toujours dans le dossier `worktrees/` à côté du dépôt (même dossier parent), créé s'il
+n'existe pas : `../worktrees/<depot>-<sujet>`. **Jamais dans `/tmp` ni `/private/tmp`**
+(vidé au redémarrage : le travail non poussé est perdu), ni ailleurs. Les chemins ci-dessous
+sont relatifs au dépôt principal.
 
 ## Comment briefer un agent en parallèle
 
@@ -34,8 +41,8 @@ Inclure systématiquement dans le brief :
 >
 > Un autre agent tourne en parallèle sur le main repo. INTERDICTION absolue d'y toucher.
 >
-> 1. Première action : `git worktree add /tmp/<sujet>-<phase> master` puis `cd /tmp/<sujet>-<phase>`
-> 2. Pour stack interne : sous-worktrees `/tmp/<sujet>-pr1` + `/tmp/<sujet>-pr2`
+> 1. Première action : `git worktree add ../worktrees/<depot>-<sujet> master` puis `cd ../worktrees/<depot>-<sujet>`
+> 2. Pour stack interne : sous-worktrees `../worktrees/<depot>-<sujet>-pr1` + `../worktrees/<depot>-<sujet>-pr2`
 > 3. Nettoie après merge : `git worktree remove --force`
 
 ## Anti-patterns
@@ -47,12 +54,12 @@ Inclure systématiquement dans le brief :
 ## Workflow recommandé (template brief)
 
 ```
-1. git worktree add /tmp/<sujet>-<phase> master
-2. cd /tmp/<sujet>-<phase>
+1. git worktree add ../worktrees/<depot>-<sujet> master
+2. cd ../worktrees/<depot>-<sujet>
 3. git checkout -b feat/<branche>
 4. <code + tests + commits + push>
 5. gh pr create
 6. <attendre merge ou retry>
 7. cd <main-repo>  (revenir au main repo HORS edits)
-8. git worktree remove --force /tmp/<sujet>-<phase>
+8. git worktree remove --force ../worktrees/<depot>-<sujet>
 ```
