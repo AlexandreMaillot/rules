@@ -1,6 +1,9 @@
 ---
 description: APPLIQUER cette architecture LORS de l'implémentation de recherche avec flutter_bloc
-globs: apps/*/lib/**/*_state.dart
+globs: apps/*/lib/**/*_state.dart, apps/*/lib/**/*_etat.dart
+paths:
+  - "apps/*/lib/**/*_state.dart"
+  - "apps/*/lib/**/*_etat.dart"
 alwaysApply: true
 ---
 

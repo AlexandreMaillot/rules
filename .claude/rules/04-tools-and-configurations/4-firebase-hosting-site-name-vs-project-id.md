@@ -1,6 +1,9 @@
 ---
-description: Le nom du site Firebase Hosting (déclaré `"site"` dans `firebase.json`) est DIFFÉRENT de l'ID projet GCP. Confondre les deux dans un script de deploy provoque `Error: Hosting site or target X not detected in firebase.json` au moment du `firebase deploy --only hosting:X`.
+description: 'Le nom du site Firebase Hosting (déclaré `"site"` dans `firebase.json`) est DIFFÉRENT de l''ID projet GCP. Confondre les deux dans un script de deploy provoque `Error: Hosting site or target X not detected in firebase.json` au moment du `firebase deploy --only hosting:X`.'
 globs: scripts/**/*.sh, apps/**/firebase.json
+paths:
+  - "scripts/**/*.sh"
+  - "apps/**/firebase.json"
 alwaysApply: false
 ---
 

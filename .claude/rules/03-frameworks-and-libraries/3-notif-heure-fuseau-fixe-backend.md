@@ -1,6 +1,8 @@
 ---
 description: Côté backend (runtime UTC, ex. Dart Frog sur Cloud Run), formater une heure destinée à l'utilisateur (notifications push/email) avec un décalage régional EXPLICITE — jamais `.toLocal()`, qui renvoie l'UTC sur un serveur UTC (heures décalées). Valable pour une région à offset fixe (sans heure d'été).
 globs: apps/*_api/**/*.dart
+paths:
+  - "apps/*_api/**/*.dart"
 alwaysApply: false
 ---
 - **Contexte** : le runtime serveur (ex. Cloud Run) est en **UTC**. `Timestamp.toDate()` / `.toLocal()` y renvoient l'heure UTC, pas l'heure locale régionale. Bug typique : un événement à 13h00 annoncé « 09h00 » dans la notif (offset oublié).

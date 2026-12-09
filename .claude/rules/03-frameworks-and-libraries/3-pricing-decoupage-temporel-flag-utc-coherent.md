@@ -1,6 +1,10 @@
 ---
 description: Toute fonction qui itère sur des frontières temporelles (`isAfter`/`isBefore` sur DateTime) doit garder un flag UTC cohérent entre le curseur et les frontières construites. Sinon, sur un serveur/test runner hors UTC, les comparaisons `millisecondsSinceEpoch` mixent LOCAL et UTC et certaines frontières sont silencieusement ratées.
 globs: apps/*_api/lib/**/*.dart, apps/**/lib/**/*decoupeur*.dart, apps/**/lib/**/*frontiere*.dart
+paths:
+  - "apps/*_api/lib/**/*.dart"
+  - "apps/**/lib/**/*decoupeur*.dart"
+  - "apps/**/lib/**/*frontiere*.dart"
 alwaysApply: false
 ---
 

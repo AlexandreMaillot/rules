@@ -1,6 +1,8 @@
 ---
 description: INTERDIRE l'enveloppement de widgets interactifs natifs avec InkWell ou GestureDetector
 globs: apps/*/lib/**/*.dart
+paths:
+  - "apps/*/lib/**/*.dart"
 alwaysApply: true
 ---
 

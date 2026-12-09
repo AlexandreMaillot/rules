@@ -1,6 +1,8 @@
 ---
 description: APPLIQUER l'API withValues LORS de la gestion de la transparence des couleurs Flutter
 globs: apps/*/lib/**/*.dart
+paths:
+  - "apps/*/lib/**/*.dart"
 alwaysApply: true
 ---
 

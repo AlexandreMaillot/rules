@@ -1,6 +1,8 @@
 ---
 description: APPLIQUER withValues au lieu de withOpacity LORS de la modification d'opacité des couleurs
 globs: apps/*/lib/**/*.dart
+paths:
+  - "apps/*/lib/**/*.dart"
 alwaysApply: true
 ---
 

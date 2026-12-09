@@ -1,5 +1,8 @@
 ---
-globs: **/*.dart,**/*/.dart
+globs: "**/*.dart,**/*/.dart"
+paths:
+  - "**/*.dart"
+  - "**/*/.dart"
 alwaysApply: false
 ---
 Classes et Interfaces :

@@ -1,6 +1,10 @@
 ---
 description: APPLIQUER l'internationalisation LORS de l'affichage de texte dans Flutter
-globs: apps/*/lib/**/*_view.dart, apps/*/lib/**/*_page.dart
+globs: apps/*/lib/**/*_view.dart, apps/*/lib/**/*_vue.dart, apps/*/lib/**/*_page.dart
+paths:
+  - "apps/*/lib/**/*_view.dart"
+  - "apps/*/lib/**/*_vue.dart"
+  - "apps/*/lib/**/*_page.dart"
 alwaysApply: true
 ---
 

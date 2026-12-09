@@ -1,6 +1,8 @@
 ---
 description: Avant de rédiger un plan qui référence des collections/champs Firestore existants, grep le code pour valider les noms exacts (snake_case officiel) au lieu de supposer. Évite les corrections post-rédaction quand l'index composite ou la requête est construit.
 globs: aidd_docs/tasks/**/*.md
+paths:
+  - "aidd_docs/tasks/**/*.md"
 alwaysApply: false
 ---
 - Avant d'écrire un nom de champ Firestore dans un plan, `grep` le modèle Dart + `fromFirestore` pour récupérer la clé snake_case réelle.

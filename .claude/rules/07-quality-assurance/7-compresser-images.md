@@ -1,6 +1,15 @@
 ---
 description: COMPRESSER systématiquement toute image AVANT de l'ajouter au projet (web, Flutter, app — tous projets)
-globs: **/*.png, **/*.jpg, **/*.jpeg, **/*.webp, **/*.gif, **/public/**, **/assets/**, **/static/**
+globs: '**/*.png, **/*.jpg, **/*.jpeg, **/*.webp, **/*.gif, **/public/**, **/assets/**, **/static/**'
+paths:
+  - "**/*.png"
+  - "**/*.jpg"
+  - "**/*.jpeg"
+  - "**/*.webp"
+  - "**/*.gif"
+  - "**/public/**"
+  - "**/assets/**"
+  - "**/static/**"
 alwaysApply: true
 ---
 

@@ -1,6 +1,8 @@
 ---
 description: TOUJOURS utiliser `await` avec `showDialog`, `showModalBottomSheet` et autres méthodes de navigation asynchrones.
 globs: apps/*/lib/**/*.dart
+paths:
+  - "apps/*/lib/**/*.dart"
 alwaysApply: true
 ---
 

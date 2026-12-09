@@ -1,6 +1,9 @@
 ---
 description: PROTÉGER le handler `FlutterError.onError` du cast `StackTrace?` qui throw en Flutter web dev-mode (DDC)
 globs: apps/*/lib/bootstrap.dart, apps/*/lib/main*.dart
+paths:
+  - "apps/*/lib/bootstrap.dart"
+  - "apps/*/lib/main*.dart"
 alwaysApply: true
 ---
 

@@ -1,6 +1,8 @@
 ---
 description: APPLIQUER les propriétés actuelles du ColorScheme LORS de l'utilisation de couleurs du thème Flutter
 globs: apps/*/lib/**/*.dart
+paths:
+  - "apps/*/lib/**/*.dart"
 alwaysApply: true
 ---
 

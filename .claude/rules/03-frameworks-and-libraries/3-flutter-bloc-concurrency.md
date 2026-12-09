@@ -1,6 +1,8 @@
 ---
 description: APPLIQUER bloc_concurrency LORS de la gestion des events dans les blocs
 globs: apps/*/lib/**/*_bloc.dart
+paths:
+  - "apps/*/lib/**/*_bloc.dart"
 alwaysApply: true
 ---
 

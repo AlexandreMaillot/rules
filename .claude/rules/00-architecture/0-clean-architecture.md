@@ -1,6 +1,8 @@
 ---
 description: APPLIQUER les principes de la Clean Architecture LORS de l’organisation du code backend
 globs: apps/*_api/**
+paths:
+  - "apps/*_api/**"
 alwaysApply: false
 ---
 Structure des couches :

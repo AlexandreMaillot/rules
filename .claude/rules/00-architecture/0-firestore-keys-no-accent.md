@@ -1,6 +1,10 @@
 ---
 description: APPLIQUER ASCII-only sur les clés Firestore éditées par dot-notation `tx.update` LORS de la création/modification d'un document Firestore.
 globs: apps/*/lib/**/*.dart, functions-src/**/*.ts, apps/*_api/**/*.dart
+paths:
+  - "apps/*/lib/**/*.dart"
+  - "functions-src/**/*.ts"
+  - "apps/*_api/**/*.dart"
 alwaysApply: true
 ---
 

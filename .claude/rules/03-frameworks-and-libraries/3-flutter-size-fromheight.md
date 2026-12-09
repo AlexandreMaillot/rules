@@ -1,6 +1,8 @@
 ---
 description: Ne jamais utiliser `Size.fromHeight(h)` pour `minimumSize` / `maximumSize` dans un `ButtonStyle`. L'API renvoie `Size(double.infinity, h)` qui force le bouton à prendre toute la largeur du parent — casse les layouts d'`AlertDialog`, de Row non-bounded, et crashe en intrinsic computation. Utiliser `Size(0, h)` pour ne contraindre que la hauteur.
 globs: apps/**/*.dart
+paths:
+  - "apps/**/*.dart"
 alwaysApply: false
 ---
 - Interdit : `minimumSize: Size.fromHeight(50)` dans un `ElevatedButton.styleFrom` / `FilledButton.styleFrom` / `OutlinedButton.styleFrom` / `TextButton.styleFrom` — c'est l'équivalent de `Size(infinity, 50)`.

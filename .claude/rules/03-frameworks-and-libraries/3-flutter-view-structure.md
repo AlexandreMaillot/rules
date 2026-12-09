@@ -1,6 +1,9 @@
 ---
 description: APPLIQUER cette structure LORS de la création d'un fichier view Flutter
-globs: apps/*/lib/**/*_view.dart
+globs: apps/*/lib/**/*_view.dart, apps/*/lib/**/*_vue.dart
+paths:
+  - "apps/*/lib/**/*_view.dart"
+  - "apps/*/lib/**/*_vue.dart"
 alwaysApply: true
 ---
 

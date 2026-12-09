@@ -1,6 +1,10 @@
 ---
 description: APPLIQUER un nommage FR 100% pour le code Dart LORS de l'écriture de nouveau code ou de plans côté frontend (projets dont la convention est le français).
 globs: apps/*/lib/**/*.dart, apps/*/test/**/*.dart, aidd_docs/tasks/**/*.md
+paths:
+  - "apps/*/lib/**/*.dart"
+  - "apps/*/test/**/*.dart"
+  - "aidd_docs/tasks/**/*.md"
 alwaysApply: true
 ---
 

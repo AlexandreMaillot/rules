@@ -1,6 +1,9 @@
 ---
 description: "`Timestamp.fromDate(DateTime).toDate()` ne préserve PAS la timezone d'origine — Firestore stocke en UTC mais `toDate()` retourne un `DateTime.local()`. Round-trip naïf → écart de fuseau. Pour des modèles métier qui round-trip Firestore, forcer `.toUtc()` côté `fromFirestore` (et idéalement côté `toFirestore` pour symétrie) afin que les égalités Equatable et les comparaisons restent cohérentes."
 globs: apps/**/lib/**/*.dart, packages/**/lib/**/*.dart
+paths:
+  - "apps/**/lib/**/*.dart"
+  - "packages/**/lib/**/*.dart"
 alwaysApply: false
 ---
 - **Anti-pattern** :

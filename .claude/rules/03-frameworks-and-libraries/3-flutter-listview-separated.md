@@ -1,6 +1,8 @@
 ---
 description: UTILISER ListView.separated au lieu de ListView.builder LORS de la création de listes avec séparateurs
 globs: apps/*/lib/**/*.dart
+paths:
+  - "apps/*/lib/**/*.dart"
 alwaysApply: true
 ---
 
