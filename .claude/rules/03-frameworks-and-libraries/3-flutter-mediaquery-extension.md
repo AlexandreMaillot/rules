@@ -1,6 +1,8 @@
 ---
 description: UTILISER les extensions MediaQuery sur BuildContext LORS de la détection responsive
 globs: apps/*/lib/**/*.dart
+paths:
+  - "apps/*/lib/**/*.dart"
 alwaysApply: true
 ---
 

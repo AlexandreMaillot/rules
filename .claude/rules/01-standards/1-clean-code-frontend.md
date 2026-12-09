@@ -1,6 +1,10 @@
 ---
 description: APPLIQUER l’architecture basée sur les fonctionnalités LORS de l’organisation du code frontend
-globs: apps/**/*_view.dart,apps/**/*_page.dart
+globs: apps/**/*_view.dart,apps/**/*_vue.dart,apps/**/*_page.dart
+paths:
+  - "apps/**/*_view.dart"
+  - "apps/**/*_vue.dart"
+  - "apps/**/*_page.dart"
 alwaysApply: false
 ---
 

@@ -1,6 +1,8 @@
 ---
 description: UTILISER le widget Visibility au lieu de if-else LORS de l'affichage conditionnel dans le widget tree pour améliorer les performances et la lisibilité
 globs: apps/*/lib/**/*.dart
+paths:
+  - "apps/*/lib/**/*.dart"
 alwaysApply: true
 ---
 

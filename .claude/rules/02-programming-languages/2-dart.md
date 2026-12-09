@@ -1,6 +1,9 @@
 ---
 description: APPLIQUER les bonnes pratiques Dart LORS de l’écriture de code Dart
-globs: **/*.dart,**/*/.dart
+globs: "**/*.dart,**/*/.dart"
+paths:
+  - "**/*.dart"
+  - "**/*/.dart"
 alwaysApply: false
 ---
 

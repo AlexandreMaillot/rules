@@ -1,6 +1,9 @@
 ---
 description: PLACER les helpers de routes Dart Frog HORS du dossier `routes/` LORS de l'extraction d'un fichier helper depuis un handler.
 globs: apps/*_api/routes/**/*.dart, apps/*_api/lib/**/*.dart
+paths:
+  - "apps/*_api/routes/**/*.dart"
+  - "apps/*_api/lib/**/*.dart"
 alwaysApply: true
 ---
 

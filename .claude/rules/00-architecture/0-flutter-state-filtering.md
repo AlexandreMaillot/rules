@@ -1,6 +1,10 @@
 ---
 description: APPLIQUER cette architecture LORS de l'implémentation de recherche ou filtrage avec Bloc
-globs: apps/*/lib/**/*_state.dart, apps/*/lib/**/*_bloc.dart
+globs: apps/*/lib/**/*_state.dart, apps/*/lib/**/*_etat.dart, apps/*/lib/**/*_bloc.dart
+paths:
+  - "apps/*/lib/**/*_state.dart"
+  - "apps/*/lib/**/*_etat.dart"
+  - "apps/*/lib/**/*_bloc.dart"
 alwaysApply: false
 ---
 

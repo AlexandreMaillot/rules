@@ -1,6 +1,9 @@
 ---
 description: En Dart 3+ `sealed class` ne peut pas être implémentée par `Fake` cross-library — `class _MockX extends Fake implements MaSealed {}` plante en compile error. Pour `mocktail` `registerFallbackValue`, utiliser une **valeur réelle** d'une sous-classe sealed plutôt qu'un Fake. Pattern aussi valide pour `bloc_test` qui exige `registerFallbackValue` pour les events / states sealed.
 globs: apps/**/test/**/*.dart, apps/**/integration_test/**/*.dart
+paths:
+  - "apps/**/test/**/*.dart"
+  - "apps/**/integration_test/**/*.dart"
 alwaysApply: false
 ---
 - **Anti-pattern** (compile error Dart 3) :

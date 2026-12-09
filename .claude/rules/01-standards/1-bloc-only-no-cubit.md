@@ -1,6 +1,10 @@
 ---
 description: APPLIQUER Bloc uniquement (pas Cubit) LORS de toute gestion d'état côté Flutter
 globs: apps/*/lib/**/*.dart, apps/*/test/**/*.dart, aidd_docs/tasks/**/*.md
+paths:
+  - "apps/*/lib/**/*.dart"
+  - "apps/*/test/**/*.dart"
+  - "aidd_docs/tasks/**/*.md"
 alwaysApply: true
 ---
 

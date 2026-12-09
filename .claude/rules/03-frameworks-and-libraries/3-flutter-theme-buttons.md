@@ -1,6 +1,9 @@
 ---
 description: INTERDIRE `double.infinity` en width dans `minimumSize` / `fixedSize` des ButtonStyle du thème Flutter
 globs: apps/*/lib/core/theme/**/*.dart, apps/*/lib/**/*theme*.dart
+paths:
+  - "apps/*/lib/core/theme/**/*.dart"
+  - "apps/*/lib/**/*theme*.dart"
 alwaysApply: true
 ---
 

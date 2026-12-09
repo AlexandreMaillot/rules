@@ -1,6 +1,8 @@
 ---
 description: APPLIQUER l'initialisation appropriée de HydratedBloc LORS de la configuration du stockage selon la plateforme cible (Web vs Mobile/Desktop)
 globs: apps/*/lib/main_*.dart
+paths:
+  - "apps/*/lib/main_*.dart"
 alwaysApply: true
 ---
 

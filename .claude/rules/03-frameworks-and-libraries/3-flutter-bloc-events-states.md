@@ -1,6 +1,11 @@
 ---
 description: APPLIQUER cette structure LORS de la création des events et states Flutter Bloc
-globs: apps/*/lib/**/*_event.dart, apps/*/lib/**/*_state.dart
+globs: apps/*/lib/**/*_event.dart, apps/*/lib/**/*_evenement.dart, apps/*/lib/**/*_state.dart, apps/*/lib/**/*_etat.dart
+paths:
+  - "apps/*/lib/**/*_event.dart"
+  - "apps/*/lib/**/*_evenement.dart"
+  - "apps/*/lib/**/*_state.dart"
+  - "apps/*/lib/**/*_etat.dart"
 alwaysApply: true
 ---
 

@@ -1,6 +1,11 @@
 ---
 description: EXTRAIRE les widgets helpers en StatelessWidget LORS de la création de méthodes retournant des widgets
-globs: apps/*/lib/**/*_view.dart, apps/*/lib/**/*_page.dart, apps/*/lib/**/*_widget.dart
+globs: apps/*/lib/**/*_view.dart, apps/*/lib/**/*_vue.dart, apps/*/lib/**/*_page.dart, apps/*/lib/**/*_widget.dart
+paths:
+  - "apps/*/lib/**/*_view.dart"
+  - "apps/*/lib/**/*_vue.dart"
+  - "apps/*/lib/**/*_page.dart"
+  - "apps/*/lib/**/*_widget.dart"
 alwaysApply: true
 ---
 

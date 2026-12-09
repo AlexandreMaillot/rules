@@ -1,6 +1,8 @@
 ---
 description: DÉSACTIVER le checkmark par défaut sur un `FilterChip`/`ChoiceChip` quand un `avatar` est fourni — ils se superposent
 globs: apps/*/lib/**/*.dart
+paths:
+  - "apps/*/lib/**/*.dart"
 alwaysApply: true
 ---
 

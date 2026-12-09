@@ -1,6 +1,10 @@
 ---
 description: APPLIQUER ces contraintes de style LORS de la création de widgets Flutter
-globs: apps/*/lib/**/*_view.dart, apps/*/lib/**/*_page.dart
+globs: apps/*/lib/**/*_view.dart, apps/*/lib/**/*_vue.dart, apps/*/lib/**/*_page.dart
+paths:
+  - "apps/*/lib/**/*_view.dart"
+  - "apps/*/lib/**/*_vue.dart"
+  - "apps/*/lib/**/*_page.dart"
 alwaysApply: true
 ---
 

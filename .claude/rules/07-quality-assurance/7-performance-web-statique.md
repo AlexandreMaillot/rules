@@ -1,6 +1,12 @@
 ---
 description: OPTIMISER la performance web (images, cache, LCP, HTTP) LORS de la création d'un site/app web, surtout en export statique
-globs: **/*.tsx, **/*.jsx, next.config.*, **/sitemap.*, **/*.html
+globs: '**/*.tsx, **/*.jsx, next.config.*, **/sitemap.*, **/*.html'
+paths:
+  - "**/*.tsx"
+  - "**/*.jsx"
+  - "next.config.*"
+  - "**/sitemap.*"
+  - "**/*.html"
 alwaysApply: true
 ---
 

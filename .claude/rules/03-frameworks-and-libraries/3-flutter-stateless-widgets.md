@@ -1,6 +1,10 @@
 ---
 description: APPLIQUER des widgets StatelessWidget séparés LORS de la création d'UI complexes
-globs: apps/*/lib/**/*_view.dart, apps/*/lib/**/*_page.dart
+globs: apps/*/lib/**/*_view.dart, apps/*/lib/**/*_vue.dart, apps/*/lib/**/*_page.dart
+paths:
+  - "apps/*/lib/**/*_view.dart"
+  - "apps/*/lib/**/*_vue.dart"
+  - "apps/*/lib/**/*_page.dart"
 alwaysApply: true
 ---
 

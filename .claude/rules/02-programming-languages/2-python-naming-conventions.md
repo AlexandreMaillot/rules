@@ -1,6 +1,8 @@
 ---
 description: 
-globs: **/*.py
+globs: "**/*.py"
+paths:
+  - "**/*.py"
 alwaysApply: false
 ---
 Classes and Exceptions:

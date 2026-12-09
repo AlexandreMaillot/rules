@@ -1,6 +1,10 @@
 ---
 description: APPLIQUER les propriétés textTheme actuelles LORS de l'utilisation du thème Flutter
-globs: apps/*/lib/**/*_view.dart, apps/*/lib/**/*_page.dart
+globs: apps/*/lib/**/*_view.dart, apps/*/lib/**/*_vue.dart, apps/*/lib/**/*_page.dart
+paths:
+  - "apps/*/lib/**/*_view.dart"
+  - "apps/*/lib/**/*_vue.dart"
+  - "apps/*/lib/**/*_page.dart"
 alwaysApply: true
 ---
 

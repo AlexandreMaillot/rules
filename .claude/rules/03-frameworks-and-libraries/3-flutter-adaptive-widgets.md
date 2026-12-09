@@ -1,6 +1,10 @@
 ---
 description: APPLIQUER les widgets adaptatifs LORS de l'utilisation de widgets natifs Flutter
-globs: apps/*/lib/**/*_view.dart, apps/*/lib/**/*_page.dart
+globs: apps/*/lib/**/*_view.dart, apps/*/lib/**/*_vue.dart, apps/*/lib/**/*_page.dart
+paths:
+  - "apps/*/lib/**/*_view.dart"
+  - "apps/*/lib/**/*_vue.dart"
+  - "apps/*/lib/**/*_page.dart"
 alwaysApply: true
 ---
 

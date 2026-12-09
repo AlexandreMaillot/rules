@@ -1,6 +1,8 @@
 ---
-description: Configurer `textCapitalization` + `autocorrect` + `enableSuggestions` selon la sémantique du champ. Email = `none` + `autocorrect: false` + `enableSuggestions: false` (sinon le clavier mobile met une majuscule auto sur le 1er caractère + propose des corrections qui bricolent la saisie). Nom/Prénom = `words` (1ʳᵉ lettre majuscule par mot) + autocorrect activé. Texte libre = `sentences`.
+description: "Configurer `textCapitalization` + `autocorrect` + `enableSuggestions` selon la sémantique du champ. Email = `none` + `autocorrect: false` + `enableSuggestions: false` (sinon le clavier mobile met une majuscule auto sur le 1er caractère + propose des corrections qui bricolent la saisie). Nom/Prénom = `words` (1ʳᵉ lettre majuscule par mot) + autocorrect activé. Texte libre = `sentences`."
 globs: apps/**/*.dart
+paths:
+  - "apps/**/*.dart"
 alwaysApply: false
 ---
 - **Email / login / username technique** :

@@ -1,6 +1,8 @@
 ---
 description: UTILISER la méthode byName() native LORS de la conversion d'un String en Enum au lieu de créer des switch ou mappings manuels
-globs: **/*.dart
+globs: '**/*.dart'
+paths:
+  - "**/*.dart"
 alwaysApply: true
 ---
 

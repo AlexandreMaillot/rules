@@ -1,6 +1,9 @@
 ---
 description: APPLIQUER une extension avec getters booléens LORS de la création d'un enum de status
-globs: apps/*/lib/**/*_state.dart
+globs: apps/*/lib/**/*_state.dart, apps/*/lib/**/*_etat.dart
+paths:
+  - "apps/*/lib/**/*_state.dart"
+  - "apps/*/lib/**/*_etat.dart"
 alwaysApply: true
 ---
 
