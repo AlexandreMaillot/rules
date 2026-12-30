@@ -128,13 +128,9 @@ class _DropdownWithSearchState<T> extends State<DropdownWithSearch<T>> {
           
           // Liste déroulante avec recherche
           if (_isOpen) ...[
-            Container(
+            // Fond, bordure et arrondi : `cardTheme`.
+            Card(
               margin: const EdgeInsets.only(top: 5),
-              decoration: BoxDecoration(
-                border: Border.all(color: Theme.of(context).colorScheme.outline),
-                borderRadius: BorderRadius.circular(10),
-                color: Theme.of(context).colorScheme.surface,
-              ),
               child: Column(
                 children: [
                   // Champ de recherche
@@ -147,67 +143,29 @@ class _DropdownWithSearchState<T> extends State<DropdownWithSearch<T>> {
                       decoration: InputDecoration(
                         hintText: widget.searchHint ?? 'Rechercher...',
                         prefixIcon: const Icon(Icons.search),
-                        border: OutlineInputBorder(
-                          borderRadius: BorderRadius.circular(8),
-                        ),
-                        contentPadding: const EdgeInsets.symmetric(
-                          horizontal: 12,
-                          vertical: 8,
-                        ),
                       ),
                     ),
                   ),
                   
                   // Liste des éléments filtrés
-                  Container(
+                  ConstrainedBox(
                     constraints: const BoxConstraints(maxHeight: 200),
                     child: ListView.separated(
                       shrinkWrap: true,
                       itemCount: _filteredItems.length,
-                      separatorBuilder: (context, index) => Divider(
-                        height: 1,
-                        color: Theme.of(context).colorScheme.outline.withValues(alpha: 0.3),
-                      ),
+                      separatorBuilder: (context, index) =>
+                          const Divider(height: 1),
                       itemBuilder: (context, index) {
                         final item = _filteredItems[index];
                         final isSelected = item == widget.selectedItem;
                         
-                        return InkWell(
+                        // Couleurs de l'élément choisi : `listTileTheme`.
+                        return ListTile(
+                          selected: isSelected,
                           onTap: () => _selectItem(item),
-                          child: Container(
-                            padding: const EdgeInsets.symmetric(
-                              horizontal: 15,
-                              vertical: 12,
-                            ),
-                            color: isSelected 
-                                ? Theme.of(context).colorScheme.primary.withValues(alpha: 0.1)
-                                : null,
-                            child: Row(
-                              children: [
-                                Expanded(
-                                  child: widget.itemBuilder != null
-                                      ? widget.itemBuilder!(context, item)
-                                      : Text(
-                                          item.toString(),
-                                          style: TextStyle(
-                                            color: isSelected
-                                                ? Theme.of(context).colorScheme.primary
-                                                : Theme.of(context).colorScheme.onSurface,
-                                            fontWeight: isSelected 
-                                                ? FontWeight.bold 
-                                                : FontWeight.normal,
-                                          ),
-                                        ),
-                                ),
-                                if (isSelected)
-                                  Icon(
-                                    Icons.check,
-                                    color: Theme.of(context).colorScheme.primary,
-                                    size: 20,
-                                  ),
-                              ],
-                            ),
-                          ),
+                          title: widget.itemBuilder?.call(context, item) ??
+                              Text(item.toString()),
+                          trailing: isSelected ? const Icon(Icons.check) : null,
                         );
                       },
                     ),
@@ -231,7 +189,7 @@ Fonctionnalités obligatoires:
 - Gestion des états (ouvert/fermé, sélectionné)
 - Fermeture via TapRegion (tap en dehors du dropdown)
 - Focus automatique sur le champ de recherche à l'ouverture
-- Design cohérent avec le thème
+- Style réglé par le thème (`inputDecorationTheme`, `cardTheme`, `listTileTheme`, `dividerTheme`), sans réglage local (cf. `3-flutter-widgets-styling`)
 
 Fermeture du dropdown:
 
@@ -249,7 +207,7 @@ DropdownWithSearch<String>(
   selectedItem: selectedValue,
   onChanged: (value) => handleChange(value),
   searchHint: 'Rechercher...',
-  decoration: InputDecoration(...),
+  decoration: const InputDecoration(labelText: 'Choix'),
 )
 ```
 
