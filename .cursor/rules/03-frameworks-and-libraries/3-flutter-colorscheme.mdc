@@ -35,27 +35,28 @@ Règles strictes:
 
 Exemples corrects:
 ```dart
-// Container avec fond
-Container(
-  decoration: BoxDecoration(
-    color: theme.colorScheme.surfaceContainerHighest,
+// Dans le thème : ce que Flutter sait dessiner (cf. `3-flutter-widgets-styling`)
+ThemeData(
+  colorScheme: colorScheme,
+  scaffoldBackgroundColor: colorScheme.surface,
+  cardTheme: CardThemeData(color: colorScheme.surfaceContainer),
+  dialogTheme: DialogThemeData(
+    backgroundColor: colorScheme.surfaceContainerHigh,
   ),
 )
 
-// Card avec couleur de surface
-Card(
-  color: theme.colorScheme.surfaceContainer,
-)
+// Dans un composant commun : ce que le thème ne sait pas dessiner
+class SurfaceAttenuee extends StatelessWidget {
+  const SurfaceAttenuee({required this.child, super.key});
 
-// Surface atténuée
-Container(
-  color: theme.colorScheme.surfaceDim,
-)
+  final Widget child;
 
-// Surface lumineuse
-Container(
-  color: theme.colorScheme.surfaceBright,
-)
+  @override
+  Widget build(BuildContext context) => ColoredBox(
+        color: Theme.of(context).colorScheme.surfaceDim,
+        child: child,
+      );
+}
 ```
 
 Exemples interdits:

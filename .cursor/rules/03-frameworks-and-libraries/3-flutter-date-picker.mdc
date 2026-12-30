@@ -69,8 +69,7 @@ class _DateInputState extends State<DateInput> {
 
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    final textTheme = theme.textTheme;
+    final textTheme = Theme.of(context).textTheme;
     final localisation = context.l10n;
 
     return BlocConsumer<MonBloc, MonState>(
@@ -102,48 +101,19 @@ class _DateInputState extends State<DateInput> {
         return InkWell(
           onTap: () => _selectDate(context),
           child: InputDecorator(
+            // Bordures, couleurs et arrondis : `inputDecorationTheme`.
+            isEmpty: _selectedDate == null,
             decoration: InputDecoration(
               labelText: localisation.formulaireAffaireDateVisite,
               hintText: localisation.formulaireAffaireDateVisiteHint,
               prefixIcon: const Icon(Icons.calendar_today),
-              border: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(10),
-              ),
-              enabledBorder: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(10),
-                borderSide: BorderSide(
-                  color: theme.colorScheme.outline,
-                ),
-              ),
-              focusedBorder: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(10),
-                borderSide: BorderSide(
-                  color: theme.colorScheme.primary,
-                  width: 2,
-                ),
-              ),
             ),
-            child: Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                Expanded(
-                  child: Text(
-                    _selectedDate != null 
-                        ? _formatDate(_selectedDate!)
-                        : localisation.formulaireAffaireDateVisiteHint,
-                    style: TextStyle(
-                      color: _selectedDate != null 
-                          ? theme.colorScheme.onSurface
-                          : theme.colorScheme.onSurface.withValues(alpha: 0.6),
-                    ),
+            child: _selectedDate == null
+                ? null
+                : Text(
+                    _formatDate(_selectedDate!),
+                    style: textTheme.bodyLarge,
                   ),
-                ),
-                Icon(
-                  Icons.calendar_today,
-                  color: theme.colorScheme.primary,
-                ),
-              ],
-            ),
           ),
         );
       },
@@ -160,6 +130,7 @@ Règles strictes:
 - OBLIGATOIRE : Format ISO YYYY-MM-DD pour le stockage
 - OBLIGATOIRE : Vérifier context.mounted avant d'utiliser le context
 - OBLIGATOIRE : Utiliser Localizations.localeOf(context) pour la locale
+- OBLIGATOIRE : Laisser le thème dessiner le champ (`inputDecorationTheme`) et le calendrier (`datePickerTheme`), sans réglage local (cf. `3-flutter-widgets-styling`)
 
 Fonctionnalités obligatoires:
 
